@@ -1,4 +1,0 @@
-{
-  "endpoint": "https://task-cache.invalid/projects/tempo",
-  "tempo": "Tempo runs no shared task cache. Upstream's tooling needs an endpoint here; .invalid never resolves, so no task output or telemetry leaves the machine."
-}
